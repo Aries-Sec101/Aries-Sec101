@@ -1,16 +1,21 @@
-## Hi there 👋
+# Bilal Azeem
 
-<!--
-**Aries-Sec101/Aries-Sec101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a B.Tech Computer Science and Engineering student specialising in cybersecurity at Glocal University, graduating in 2027. I use Python and Linux to study how security teams can investigate activity in logs.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Advanced SSH Honeypot for Cyber Threat Intelligence and Attacker Behaviour Analysis](https://github.com/Aries-Sec101/ssh-honeypot-threat-intelligence)
+
+I built a Streamlit dashboard around Cowrie to explore a question: **which SSH activity deserves review first?**
+
+In my lab, a sample with five records ranked above a local source with 83. I traced that difference to the scoring rules and built a view that shows the factors behind each score.
+
+[Explore the lab results and scoring example →](https://github.com/Aries-Sec101/ssh-honeypot-threat-intelligence#why-five-records-outranked-83)
+
+## Tools I use
+
+- **Data analysis** · Python, pandas, SQLite
+- **Security monitoring** · Cowrie, Linux, MITRE ATT&CK
+- **Visualisation** · Streamlit, Plotly
+
+I’m currently learning how to distinguish an attempted action from a successful one using the events that follow a command.
